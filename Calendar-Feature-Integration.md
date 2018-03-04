@@ -118,4 +118,6 @@ function storeToken(token) {
 }
 ```
 ![](https://www.dropbox.com/s/x7dfdq6i27s4op5/GoogleAPI_Screenshot.JPG?dl=0)
-[This Link](https://developers.google.com/apis-explorer/?hl=en_US#p/calendar/v3/) has the list of all the functions that can be used to manage events and calendars.
+[This Link](https://developers.google.com/apis-explorer/?hl=en_US#p/calendar/v3/) has the list of all the functions that can be used to manage events and calendars.  
+
+Since the client keys needed to run the API on the application has already been coded and stored in a JSON file, anyone that is working on this project may use the API. However, not anyone may have full access to **Google Developer's Console**.  Google Developer Console shows the API Keys and other credentials in order to access Google's API. A Google account is needed in order to be a part of the Google Developer Console Access, but it does not seem essential in the process of working on this project.
