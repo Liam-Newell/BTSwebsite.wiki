@@ -17,7 +17,7 @@ To summarize:
 To make sure that the insertion of the event remains in sync locally and through Google, a method must be in place to make sure that if any of the two event insertions fail, then the successful insertion should be deleted or undone.
 
 ## Using Google's API Services 
-The code block below is the code that is needed to access Google's API. It must be used to Create, Retrieve, Update, and Delete events on Google Calendar.
+The code block below (written by Google) is the code that is needed to access Google's API. It must be used to Create, Retrieve, Update, and Delete events on Google Calendar.
 
 ```javascript
 var fs = require('fs');
