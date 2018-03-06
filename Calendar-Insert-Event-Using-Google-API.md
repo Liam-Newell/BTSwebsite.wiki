@@ -49,4 +49,4 @@ calendar.events.insert({
   console.log('Event created: %s', event.htmlLink);
 });
 ```
-Note: "var event" on the code contains the request body
+Note: event variable on the code contains the request body needed to finish the insertion of the event
