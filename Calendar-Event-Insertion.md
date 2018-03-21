@@ -7,7 +7,9 @@ The code block below shows what Google API needs to insert an event on the calen
 A POST URL is needed to be implemented, and it must include the calendar ID and the API key provided by Google. Optional attributes that can be implemented as part of a post request can be **maxAttendees, sendNotifications, and supportsAttachments**. Once the POST request has been implemented, a request body must be implemented. For this request to be executed properly, the body must implement a start and end dates. The title of the event (summary) and other attributes are considered optional. To add a time to the event, dateTime attribute must be implemented, and it requires a date and time as a string.  
 
 More information about the insert function can be found here[here](https://developers.google.com/calendar/v3/reference/events/insert).  
-API Explorer that shows how the insert function works can be found [here](https://developers.google.com/apis-explorer/?hl=en_US#p/calendar/v3/calendar.events.insert)
+API Explorer that shows how the insert function works can be found [here](https://developers.google.com/apis-explorer/?hl=en_US#p/calendar/v3/calendar.events.insert)  
+
+Church Calendar ID (required to execute insertion request): eskmblui7diket7q64ms95cv58@group.calendar.google.com
 ```javascript
 POST https://www.googleapis.com/calendar/v3/calendars/eskmblui7diket7q64ms95cv58%40group.calendar.google.com/events?key={YOUR_API_KEY}
  
