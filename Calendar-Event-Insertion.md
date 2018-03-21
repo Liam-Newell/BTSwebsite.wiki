@@ -11,7 +11,7 @@ To begin, the application must be able to make **HTTP requests** to access Googl
 More information about the insert function can be found [here](https://developers.google.com/calendar/v3/reference/events/insert).  
 API Explorer that shows how the insert function works can be found [here](https://developers.google.com/apis-explorer/?hl=en_US#p/calendar/v3/calendar.events.insert)  
 
-Church Calendar ID (required to execute insertion request): eskmblui7diket7q64ms95cv58@group.calendar.google.com
+Project Calendar ID (required to execute insertion request): eskmblui7diket7q64ms95cv58@group.calendar.google.com
 ```javascript
 POST https://www.googleapis.com/calendar/v3/calendars/eskmblui7diket7q64ms95cv58%40group.calendar.google.com/events?key={YOUR_API_KEY}
  
