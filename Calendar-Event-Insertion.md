@@ -25,3 +25,12 @@ POST https://www.googleapis.com/calendar/v3/calendars/eskmblui7diket7q64ms95cv58
  "summary": "Easter" //Title of the event
 }
 ```
+## Sources
+**API Explorer**   
+https://developers.google.com/apis-explorer/?hl=en_US#p/calendar/v3/calendar.events.insert  
+
+**Event Insertion API**  
+https://developers.google.com/calendar/v3/reference/events/insert  
+
+**4 ways for making HTTP(S) requests with Node.js**  
+https://codeburst.io/4-ways-for-making-http-s-requests-with-node-js-c524f999942d
